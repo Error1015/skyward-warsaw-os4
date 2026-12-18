@@ -8,7 +8,7 @@ Skyward 是使用 Rust 编写的 recovery，从零开始编写。
 
 ## 本仓库
 
-这是 [kirklin/skyward](https://github.com/kirklin/skyward) 的 fork，维护 REDMI K90 Ultra（`warsaw`）在 OS4.0.8.0（Android 17）上的构建：设备配置按这一版固件重新核对，下面这些问题在这一版上是修好之后才可用的。
+这是 [kirklin/skyward](https://github.com/kirklin/skyward) 的 fork，维护 REDMI K90 Ultra（`warsaw`）在 OS4.0.8.0（Android 17）上的构建，并已适配 OS4.0.100.1 Beta：设备配置按这一版固件重新核对，下面这些问题在这一版上是修好之后才可用的。
 
 ### 与上游的差别
 
@@ -103,7 +103,7 @@ Skyward 是使用 Rust 编写的 recovery，从零开始编写。
 
 | 机型 | 代号 | 测试的系统版本 |
 | --- | --- | --- |
-| REDMI K90 Ultra | `warsaw` | OS4.0.8.0.XHPCNXM（Android 17） |
+| REDMI K90 Ultra | `warsaw` | OS4.0.8.0.XHPCNXM（Android 17）、OS4.0.100.1 Beta |
 
 这个仓库只维护这一台机型：`devices/` 下只有它的配置，机型的快照、测试和构建也只按它来做。上游支持的其他机型见 [kirklin/skyward](https://github.com/kirklin/skyward)。
 

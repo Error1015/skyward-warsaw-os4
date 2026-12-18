@@ -9,7 +9,8 @@ Skyward is a recovery written in Rust, from scratch.
 ## This fork
 
 This is a fork of [kirklin/skyward](https://github.com/kirklin/skyward) that keeps
-the build for the REDMI K90 Ultra (`warsaw`) on OS4.0.8.0 (Android 17): the device
+the build for the REDMI K90 Ultra (`warsaw`) on OS4.0.8.0 (Android 17), also
+adapted to OS4.0.100.1 Beta: the device
 configuration is checked again against that release, and the problems below are
 what had to be fixed before the build was usable.
 
@@ -133,7 +134,7 @@ read and set properties.
 
 | Device | Codename | Tested system version |
 | --- | --- | --- |
-| REDMI K90 Ultra | `warsaw` | OS4.0.8.0.XHPCNXM (Android 17) |
+| REDMI K90 Ultra | `warsaw` | OS4.0.8.0.XHPCNXM (Android 17), OS4.0.100.1 Beta |
 
 This fork keeps this one device: `devices/` holds its configuration alone, and
 the snapshots, tests and builds are made for it alone. The other devices the
